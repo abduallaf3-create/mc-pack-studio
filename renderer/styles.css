@@ -659,3 +659,6 @@ html.no-anim *, html.no-anim *::before { animation: none !important; transition:
 .phc.hid canvas { opacity: .25; }
 .phc.hid span { text-decoration: line-through; opacity: .7; }
 .phc.hid .phx { opacity: 1; color: #ef4444; }
+
+.made-by { margin-top: 10px; text-align: center; font-size: 11.5px; letter-spacing: .3px; color: var(--dim, #8b93a7); opacity: .75; user-select: none; }
+.made-by b { font-weight: 700; background: linear-gradient(90deg, #a78bfa, #f0abfc); -webkit-background-clip: text; background-clip: text; color: transparent; }

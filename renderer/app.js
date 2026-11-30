@@ -111,7 +111,8 @@ function renderRail() {
     <div class="side-fill"></div>
     ${nav('settings', 'gear', 'الإعدادات')}
     ${p ? `<div class="now" style="margin-top:10px"><div class="row" style="gap:10px"><img id="now-ic"><div style="min-width:0"><div class="nm">${esc(p.name)}</div><div class="dim small">${esc(clientOf(p.clientId).name)} · <span class="ltr">${esc(p.version)}</span></div></div></div>
-      <button class="play" id="now-play">${icon('play', 18)} تثبيت الباك</button></div>` : ''}`;
+      <button class="play" id="now-play">${icon('play', 18)} تثبيت الباك</button></div>` : ''}
+    <div class="made-by" dir="ltr">made by <b>hoj2el</b></div>`;
   $$('#side [data-v]').forEach((b) => b.onclick = () => go(b.dataset.v));
   if (p) { api.file.icon(p.id).then((b) => { const i = $('#now-ic'); if (b && i) i.src = 'data:image/png;base64,' + b; }); $('#now-play').onclick = () => installPack(); }
 }
